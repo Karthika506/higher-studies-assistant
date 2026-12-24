@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build & test outputs
+build/
+dist/
+coverage/
+.playwright-cli/
+
+# Environment & local secrets (keep .env.example committed)
+.env
+.env*
+!.env.example
+
+# Python virtualenvs & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite database
+backend/higher_studies.db
+backend/*.db
+*.db-wal
+*.db-shm
+
+# OS, editor & log files
+.DS_Store
+*.log
+*.local

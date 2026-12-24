@@ -1,0 +1,6 @@
+{
+  "name": "Higher Studies Assistant",
+  "description": "Multi-Agent AI Copilot for planning, preparing, and managing postgraduate and international higher education journeys (MS, MBA, PhD).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
